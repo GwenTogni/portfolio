@@ -1,4 +1,4 @@
-
+/* GENERALI */
 html {
 	padding: 0;
 	font-family: 'Roboto', Arial, Helvetica, sans-serif;
@@ -10,11 +10,13 @@ body {
 	padding: 0;
 }
 
+/* ICONE FONT AWESOME */
 i {
 	min-width: 30px;
 	color: rgba(255, 255, 255, 0.3);
 }
 
+/* TABELLA CONTATTI */
 table {
 	font-size: 30px;
 	th {
@@ -35,39 +37,31 @@ table {
 	}
 }
 
+/* CONTATTI (SOLO PER VERSIONE MOBILE) */
 .container2>.contattiMobile {
 	display: none;
 }
 
-.ritratto {
-	position: absolute;
-	top: 0;
-	right: 40px;
-	background-color: rgb(0, 20, 50);
-	border: 2px solid rgba(255, 255, 255, 0.3);
-	width: 600px;
-	max-height: 800px;
-}
-
+/* DIVISORIO HOME PAGE */
 .banner {
 	position: relative;
-	height: 150px;
+	height: 180px;
 	width: 100%;
 	overflow: hidden;
 }
 
-.banner>section>img {
-		width: 100%;
-		opacity: 0.5;
-	}
+/* .banner>section>img {
+	width: 100%;
+	opacity: 0.5;
+}
 
 .banner>p {
 	position: absolute;
 	margin: 20px;
 	bottom: 10px;
-}
+} */
 
-/* Testi */
+/* TESTI */
 h1 {
 	margin: 1.5vh 0 0 5vh;
 	width: fit-content;
@@ -124,7 +118,7 @@ hr {
 	border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
-select {
+/* select {
 	border: none;
 	font-size: 18px;
 	color: rgb(255, 255, 255);
@@ -138,8 +132,9 @@ select {
 	select:hover {
 		color: rgb(60, 60, 150);
 		background-color: rgb(200, 255, 0);
-	}
+	} */
 
+/* FILTRI HOME PAGE */
 .filter {
 	border: none;
 	font-size: 18px;
@@ -165,7 +160,7 @@ select {
 	display: none;
 }
 
-/* Contenuto */
+/* CONTENUTO PAGINE */
 .container {
 	min-height: 80vh;
 	padding: 20px;
@@ -250,7 +245,7 @@ select {
 		margin: 15px 0 15px 0;
 	}
 
-/* Header */
+/* HEADER */
 header {
 	background-image: linear-gradient(180deg, rgb(0, 20, 50),rgba(0, 20, 50, 0));
 	top: 0;
@@ -309,7 +304,7 @@ header {
 				max-width: 70px;
 			}
 
-/* Footer */
+/* FOOTER */
 footer {
 	background-color: rgb(0, 10, 35);
 	margin-top: 50px;
@@ -344,7 +339,7 @@ footer {
 				}
 			}
 
-/* Menu Dropdown */
+/* PULSANTE DROPDOWN (SOLO PER VERSIONE MOBILE)*/
 .menuPulsante {
 	display: none;
 	right: 20px;
@@ -363,6 +358,7 @@ footer {
 		background-color: rgb(255,255,255);
 	}
 
+/* MENU DROPDOWN (SOLO PER VERSIONE MOBILE)*/
 .menuVoci {
 	background-color: rgb(100,100,255);
 	right: 0;
@@ -390,7 +386,7 @@ footer {
 		text-decoration: none;
 	}
 
-/* Cards Home Page */
+/* CARDS HOME PAGE */
 .projects {
 	display:flex;
 	flex-wrap: wrap;
@@ -447,13 +443,14 @@ footer {
 	}
 }
 
+/* VIDEO INCORPORATI */
 video {
 	margin: 20px 20px 0 0;
 	flex: 1;
 	width: 600px;
 }
 
-/* Video YouTube */
+/* VIDEO YOUTUBE */
 iframe {
 	border: 2px solid rgba(255, 255, 255, 0.3);
 	/* border-radius: 10px; */
@@ -465,7 +462,18 @@ iframe {
 	max-width: 800px;
 }
 
-/* Responsive versione tablet */
+/* RITRATTO CHI SONO */
+.ritratto {
+	position: absolute;
+	top: 0;
+	right: 40px;
+	background-color: rgb(0, 20, 50);
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	width: 600px;
+	max-height: 800px;
+}
+
+/* RESPONSIVE --> VERSIONE TABLET */
 @media only screen and (max-width: 1320px) {
 	.ritratto {
 		position: relative;
@@ -475,7 +483,7 @@ iframe {
 	}
 }
 
-/* Responsive versione mobile */
+/* RESPONSIVE --> VERSIONE MOBILE */
 @media only screen and (max-width: 600px) {
 
 	header>div>a>h1 {
