@@ -35,6 +35,10 @@ table {
 	}
 }
 
+.container2>.contattiMobile {
+	display: none;
+}
+
 .ritratto {
 	position: absolute;
 	top: 0;
@@ -56,19 +60,6 @@ table {
 		width: 100%;
 		opacity: 0.5;
 	}
-
-	/* .player {
-		left: 70%;
-		width: 15%;
-		bottom: -50px;
-		position: absolute;
-	}
-	.enemy {
-		left: 30%;
-		width: 30%;
-		top: 100px;
-		position: absolute;
-	} */
 
 .banner>p {
 	position: absolute;
@@ -477,19 +468,11 @@ iframe {
 /* Responsive versione tablet */
 @media only screen and (max-width: 1320px) {
 	.ritratto {
-		/* display: none; */
 		position: relative;
 		max-width: 100%;
 		left: 0;
 		margin: 20px 20px 20px 0;
 	}
-
-	/* .player {
-		width: 25%;
-	}
-	.enemy {
-		width: 35%;
-	} */
 }
 
 /* Responsive versione mobile */
@@ -509,10 +492,19 @@ iframe {
 	}
 
 	table {
+		display: none;
 		th {
 			font-size: 18px;
 			padding: 10px 10px 0 0;
 		}
+	}
+
+	div>p>a {
+		color: rgb(100, 100, 255);
+		text-decoration: none;
+	}
+	div>p>a:hover {
+		color: rgb(200, 255, 0);
 	}
 
 	.menuPulsante {
@@ -539,6 +531,14 @@ iframe {
 
 	.banner>div {
 		display: none;
+	}
+
+	.container2>div {
+		display: grid;
+	}
+
+	.container2>.contattiMobile {
+		display: grid;
 	}
 
 	.container2>img {
